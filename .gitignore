@@ -1,6 +1,6 @@
 .vs
-Debug/
-Release/
+/Debug/
+/Release/
 innoscript.iss
 build-*
 tinypng/Debug
