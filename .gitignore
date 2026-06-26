@@ -1,0 +1,12 @@
+.vs
+Debug/
+Release/
+innoscript.iss
+build-*
+tinypng/Debug
+tinypng/Release
+tinypng/x64
+.DS_Store
+yong.pfx
+aqtinstall.log
+.workbuddy/
